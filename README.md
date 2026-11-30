@@ -71,10 +71,14 @@
     <a href="https://github.com/"><img src="https://img.icons8.com/color/48/000000/github--v1.png"/></a>
     <a href="https://about.gitlab.com/"><img src="https://img.icons8.com/color/48/000000/gitlab.png"/></a>
     <a href="https://www.cloudflare.com/"><img src="https://img.icons8.com/color/48/000000/cloudflare.png"/></a>
+    <a href="https://vercel.com/"><img src="https://img.icons8.com/color/48/000000/vercel.png"/></a>
     <a href="https://www.linux.org/"><img src="https://img.icons8.com/color/48/000000/linux.png"/></a>
+    <a href="https://www.gnu.org/software/bash/"><img src="https://img.icons8.com/color/48/000000/bash.png"/></a>
     <!-- Services / AI -->
     <a href="https://stripe.com/"><img src="https://img.icons8.com/color/48/000000/stripe.png"/></a>
     <a href="https://openai.com/"><img src="https://img.icons8.com/color/48/000000/chatgpt.png"/></a>
+    <a href="https://claude.ai/"><img src="https://img.icons8.com/fluency/48/000000/claude-ai.png"/></a>
+    <a href="https://gemini.google.com/"><img src="https://img.icons8.com/color/48/000000/gemini-ai.png"/></a>
 
 </div>
 
