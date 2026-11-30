@@ -79,6 +79,9 @@
     <a href="https://openai.com/"><img src="https://img.icons8.com/color/48/000000/chatgpt.png"/></a>
     <a href="https://claude.ai/"><img src="https://img.icons8.com/fluency/48/000000/claude-ai.png"/></a>
     <a href="https://gemini.google.com/"><img src="https://img.icons8.com/color/48/000000/gemini-ai.png"/></a>
+    <br>
+    <!-- Testing / CI -->
+    <a href="https://skillicons.dev"><img height="44" src="https://skillicons.dev/icons?i=githubactions,vitest" /></a>
 
 </div>
 
